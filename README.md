@@ -1,16 +1,44 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**umarfarooq-sec/umarfarooq-sec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Umar Farooq
 
-Here are some ideas to get you started:
+**Cybersecurity Student · Aspiring Security Practitioner**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`C++` · `Linux` · `Networking` · `Web Development`
+
+</div>
+
+---
+
+## About me
+
+I'm a cybersecurity student building a strong foundation in secure computing, programming, and problem-solving. I learn best through hands-on practice and small projects.
+
+## Currently learning
+
+| Area | Focus |
+| :--- | :--- |
+| Cybersecurity | Security fundamentals and defensive concepts |
+| Networking | IP addressing and network basics |
+| Linux | Command line and system administration basics |
+| Programming | C++ and structured problem-solving |
+| Web development | HTML, CSS, and JavaScript |
+| Version control | Git and GitHub |
+
+## What I'm working toward
+
+- Building small, practical projects that demonstrate what I've learned.
+- Improving my understanding of systems, networks, and security.
+- Keeping clear documentation and developing good coding habits.
+
+## Portfolio
+
+I'm at the beginning of my GitHub journey. I'll use this space to document my progress and share personal projects as I build them.
+
+---
+
+<div align="center">
+
+**Learn consistently. Build practically. Think securely.**
+
+</div>
